@@ -58,7 +58,7 @@ $ node ace db:seed
 ```
 👍 That's It for the API setup.
 
-📝 See Sample Data credentials here.
+📝 See Sample Data credentials [here](https://github.com/RxCP/rxcp/wiki/Sample-Data#credentials).
 
 ## Setup Admin Web
 At the root of the project cd to `/apps/admin` then copy `.env.example` to `.env`
