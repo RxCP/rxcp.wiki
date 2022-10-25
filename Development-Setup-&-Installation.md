@@ -46,6 +46,17 @@ RAGNAROK_PASSWORD=killmeall
 RAGNAROK_DB_NAME=ragnarok
 ```
 
+## Setup Admin Web
+At the root of the project cd to `/apps/admin` then copy `.env.example` to `.env`
+
+Generate a secret key for `ASTROAUTH_SECRET` [here](https://generate-secret.vercel.app/32).
+Just leave `PUBLIC_API_URL` and `ASTROAUTH_URL` unless you want to change the port.
+```sh
+PUBLIC_API_URL=http://127.0.0.1:3333
+ASTROAUTH_URL=http://127.0.0.1:8080
+ASTROAUTH_SECRET=24f17c934facd4178476419cb93cc59c
+```
+
 
 
 ⚠️ more instructions coming soon
