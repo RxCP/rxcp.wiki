@@ -15,3 +15,5 @@ Install dependencies
 $ cd rxcp
 $ pnpm i
 ```
+
+⚠️ more instructions coming soon
