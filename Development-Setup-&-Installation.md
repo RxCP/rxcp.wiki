@@ -57,6 +57,15 @@ ASTROAUTH_URL=http://127.0.0.1:8080
 ASTROAUTH_SECRET=24f17c934facd4178476419cb93cc59c
 ```
 
+## Running the application
+Running on development mode. This will run the `api` and `admin`.
+
+```
+pnpm dev
+```
+- API - http://127.0.0.1:3333
+- Admin Dashboard - http://127.0.0.1:8080
+
 
 
 ⚠️ more instructions coming soon
