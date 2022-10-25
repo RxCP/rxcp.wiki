@@ -29,6 +29,8 @@ Copy `.env.example` to `.env`
 ### Setup Database
 > Create 1 database for your rxcp. This DB will be for the rxcp itself.
 
+> Don't know how to create a database ? Click [here](https://letmegooglethat.com/?q=how+to+create+a+mysql+database)
+
 > ⚠️ Ragnarok database is required here so If you don't have any you can grab one at `example` folder.
 
 Let's update our value to the correct one. Open `.env` and edit theses variables.
@@ -45,6 +47,18 @@ RAGNAROK_USER=root
 RAGNAROK_PASSWORD=root
 RAGNAROK_DB_NAME=ragnarok
 ```
+
+After we're done changing the variables It's time to run the migration (Still at the `/apps/api`).
+```
+$ node ace migration:run
+```
+Then to add sample data run:
+```
+$ node ace db:seed
+```
+👍 That's It for the API setup.
+
+📝 See Sample Data credentials here.
 
 ## Setup Admin Web
 At the root of the project cd to `/apps/admin` then copy `.env.example` to `.env`
