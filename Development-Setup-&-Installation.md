@@ -35,7 +35,7 @@ Copy `.env.example` to `.env`
 
 Update your database credentials in `.env`
 ```
-// .env
+// /apps/api/.env
 MYSQL_HOST=localhost
 MYSQL_PORT=3306
 MYSQL_USER=root
