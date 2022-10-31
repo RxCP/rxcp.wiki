@@ -10,7 +10,7 @@ Clone the [repository](https://github.com/RxCP/rxcp)
 $ git clone https://github.com/RxCP/rxcp
 ```
 
-Install dependencies
+Install dependencies via **pnpm** (recommended)
 ```
 $ cd rxcp
 $ pnpm i
@@ -29,12 +29,13 @@ Copy `.env.example` to `.env`
 ### Setup Database
 > Create 1 database for your rxcp. This DB will be for the rxcp itself.
 
-> Don't know how to create a database ? Click [here](https://letmegooglethat.com/?q=how+to+create+a+mysql+database)
+> Don't know how to create a database? Click [here](https://letmegooglethat.com/?q=how+to+create+a+mysql+database)
 
-> ⚠️ Ragnarok database is required here so If you don't have any you can grab one at `example` folder.
+> ⚠️ Ragnarok database is required, If you don't have one kindly look at the `example` folder.
 
-Let's update our value to the correct one. Open `.env` and edit theses variables.
+Update your database credentials in `.env`
 ```
+// .env
 MYSQL_HOST=localhost
 MYSQL_PORT=3306
 MYSQL_USER=root
@@ -52,7 +53,7 @@ After we're done changing the variables It's time to run the migration (Still at
 ```
 $ node ace migration:run
 ```
-Then to add sample data run:
+Then to add sample data (optional) run:
 ```
 $ node ace db:seed
 ```
