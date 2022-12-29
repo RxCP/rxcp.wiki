@@ -7,21 +7,20 @@
 ## Installation
 Clone the [repository](https://github.com/RxCP/rxcp)
 ```sh
-$ git clone https://github.com/RxCP/rxcp
+git clone https://github.com/RxCP/rxcp
 ```
 
 Install dependencies via **pnpm** (recommended)
-```
-$ cd rxcp
-$ pnpm i
+```sh
+cd rxcp && pnpm i
 ```
 
 ## Setup API Server
 The next thing we need to do is setup our API server.
 
 At the root of the project cd to `/apps/api`
-```
-$ cd apps/api
+```sh
+cd apps/api
 ```
 Copy `.env.example` to `.env`
 
@@ -50,12 +49,12 @@ RAGNAROK_DB_NAME=ragnarok
 ```
 
 After we're done changing the variables It's time to run the migration (Still at the `/apps/api`).
-```
-$ node ace migration:run
+```sh
+node ace migration:run
 ```
 Then to add sample data (optional) run:
-```
-$ node ace db:seed
+```sh
+node ace db:seed
 ```
 👍 That's It for the API setup.
 
@@ -67,7 +66,7 @@ At the root of the project cd to `/apps/admin` then copy `.env.example` to `.env
 ## Running the application
 Running on development mode. This will run the `api` and `admin`.
 
-```
+```sh
 pnpm dev
 ```
 - API - http://127.0.0.1:3001
