@@ -52,7 +52,7 @@ After we're done changing the variables It's time to run the migration (Still at
 ```sh
 node ace migration:run
 ```
-Then to add sample data (optional) run:
+Then to add sample data run:
 ```sh
 node ace db:seed
 ```
